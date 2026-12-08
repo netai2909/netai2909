@@ -1,43 +1,42 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,25:FFD93D,50:6BCB77,75:4D96FF,100:9B5DE5&height=210&section=header&text=Nitai%20Samanta&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20IoT%20%E2%80%A2%20Real-Time%20Web%20Builder&descAlignY=60&descSize=18" width="100%" alt="Nitai Samanta Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:6366F1,70:8B5CF6,100:06B6D4&height=200&section=header&text=Nitai%20Samanta&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20IoT%20%26%20Web%20Apps&descAlignY=62&descSize=19" width="100%" alt="Nitai Samanta Header"/>
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Connecting+IoT+Hardware+to+Live+Dashboards;Building+Privacy-First+Presence+%26+Safety+Systems;Full-Stack+JavaScript+%26+Real-Time+WebSockets;Living%2C+laughing%2C+and+loving+life+%F0%9F%99%82" alt="Typing SVG" />
+  <em>Full-stack &amp; IoT developer turning hardware and ideas into clean, real-time web apps.</em>
 </p>
 
 <p align="center">
   <a href="https://github.com/netai2909">
-    <img src="https://img.shields.io/github/followers/netai2909?label=Followers&style=for-the-badge&color=9B5DE5&logo=github" alt="GitHub followers"/>
+    <img src="https://img.shields.io/github/followers/netai2909?label=Followers&style=for-the-badge&color=6366F1&logo=github" alt="GitHub followers"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=netai2909&style=for-the-badge&color=FF6B6B" alt="Profile views"/>
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%7C%20IoT%20%7C%20WebSockets-00BBF9?style=for-the-badge" alt="Focus"/>
+  <img src="https://komarev.com/ghpvc/?username=netai2909&style=for-the-badge&color=06B6D4" alt="Profile views"/>
 </p>
 
 ---
 
-## 🚀 About Me
+## 👋 About Me
 
-- 🛰️ Engineering **[room-safety-server](https://github.com/netai2909/room-safety-server)** — privacy-first LD2420 mmWave room presence & zone tracking backend
+- 🛰️ Building **[room-safety-server](https://github.com/netai2909/room-safety-server)** — privacy-first LD2420 room presence & zone tracking backend
 - 💉 Created **[VacciTrack](https://github.com/netai2909/VacciTrack)** — IoT cold-chain vaccine temperature monitor for rural health centres
-- ⚡ Passionate about **hardware + web** and real-time WebSockets
-- 😄 Motto: *Living, laughing, and loving life*
+- ⚡ Exploring **hardware + web** and real-time WebSockets
+- 🙂 *Living, laughing, and loving life*
 
 ---
 
-## 🌈 Tech Stack
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSockets"/>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-0F172A?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/WebSockets-0F172A?style=for-the-badge&logo=socketdotio&logoColor=38BDF8" alt="WebSockets"/>
+  <img src="https://img.shields.io/badge/Arduino-0F172A?style=for-the-badge&logo=arduino&logoColor=00979D" alt="Arduino"/>
+  <img src="https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css3&logoColor=38BDF8" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Vercel-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
 </p>
 
 ---
@@ -46,26 +45,26 @@
 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
-| 🛰️ [**room-safety-server**](https://github.com/netai2909/room-safety-server) | Privacy-first **LD2420** room presence, zone tracking & activity backend + live dashboard | `Node.js` · `Express` · `WebSockets` · `libSQL` |
-| 💉 [**VacciTrack**](https://github.com/netai2909/VacciTrack) · [Live](https://vacci-track-lake.vercel.app) | IoT cold-chain vaccine temperature monitor for village health centres with Arduino sensors | `Arduino` · `Node.js` · `Vite` |
+| 🛰️ [**room-safety-server**](https://github.com/netai2909/room-safety-server) | Privacy-first **LD2420** room presence, zone tracking & activity backend + dashboard | `Node.js` · `Express` · `WebSockets` · `libSQL` |
+| 💉 [**VacciTrack**](https://github.com/netai2909/VacciTrack) · [Live](https://vacci-track-lake.vercel.app) | IoT cold-chain vaccine temperature monitor for village health centres | `Arduino` · `Node.js` · `Vite` |
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=netai2909&show_icons=true&theme=radical&hide_border=true&rank_icon=github" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=netai2909&layout=compact&theme=radical&hide_border=true" alt="Top languages" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=netai2909&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=netai2909&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=netai2909&theme=radical&hide_border=true" alt="GitHub streak" height="165"/>
+  <img src="https://streak-stats.demolab.com?user=netai2909&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=netai2909&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" width="95%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=netai2909&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="95%"/>
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B5DE5,25:4D96FF,50:6BCB77,75:FFD93D,100:FF6B6B&height=110&section=footer" width="100%" alt="Footer Wave"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:8B5CF6,70:6366F1,100:0F172A&height=100&section=footer" width="100%" alt="Footer Wave"/>
 </div>
