@@ -1,0 +1,11 @@
+<svg viewBox="0 0 1200 120" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="35%" stop-color="#7C3AED"/>
+      <stop offset="70%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,45 Q300,0 600,45 T1200,40 L1200,120 L0,120 Z" fill="url(#footGrad)"/>
+</svg>
