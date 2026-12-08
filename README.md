@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:6366F1,70:8B5CF6,100:06B6D4&height=200&section=header&text=Nitai%20Samanta&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20IoT%20%26%20Web%20Apps&descAlignY=62&descSize=19" width="100%" alt="Nitai Samanta Header"/>
+  <img src="./header.svg" width="100%" alt="Nitai Samanta Header"/>
 </div>
 
 <p align="center">
@@ -53,12 +53,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=netai2909&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=netai2909&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=netai2909&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
+  <img src="https://streak-stats.demolab.com?user=netai2909&theme=tokyonight&hide_border=true" alt="GitHub streak" height="170"/>
 </p>
 
 <p align="center">
@@ -66,5 +61,5 @@
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:8B5CF6,70:6366F1,100:0F172A&height=100&section=footer" width="100%" alt="Footer Wave"/>
+  <img src="./footer.svg" width="100%" alt="Footer Wave"/>
 </div>
